@@ -1,0 +1,4 @@
+FirstName,LastName,Department,JobTitle,OU,SecurityGroup
+Tendai,Banda,IT,Junior SysAdmin,"OU=IT,OU=Departments,DC=chimzy,DC=com",GRP_IT_Staff
+Chisomo,Phiri,Finance,Accountant,"OU=Finance,OU=Departments,DC=chimzy,DC=com",GRP_Finance_Users
+Thabo,Mwale,Sales,Account Executive,"OU=Sales,OU=Departments,DC=chimzy,DC=com",GRP_Sales_Team
